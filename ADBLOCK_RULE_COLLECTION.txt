@@ -4,8 +4,8 @@
 !Homepage: https://github.com/REIJI007/Adblock-Rule-Collection
 !LICENSE1：https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-GPL3.0
 !LICENSE2：https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-CC%20BY-NC-SA%204.0
-!生成时间: 2026-12-19 04:27:27 UTC+08:00
-!有效规则数目: 2585130
+!生成时间: 2026-12-19 07:53:46 UTC+08:00
+!有效规则数目: 2585178
 
 $$a[href="/js/app.htm?url="]
 $$a[href="changhong886.com"]
@@ -70219,10 +70219,8 @@ bedbathandbeyond.com#?#article[data-e2e="productTile"]:has(a[rel*="sponsored"])
 bedfix.wurstclient.net#$?#ins[data-ad-client^="ca-pub-"] { remove: true; }
 bedfix.wurstclient.net#@#ins.adsbygoogle[data-ad-client]
 bedfix.wurstclient.net#@#ins.adsbygoogle[data-ad-slot]
-bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read DocumentFragment.prototype.querySelectorAll; replace-outbound-value TextDecoder.prototype.decode /^[{]"accountMeta":/ !; prevent-element-src-loading script /^https:[/][/][^/]+[/][^/.?#]+[.]js$/
 bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read DocumentFragment.prototype.querySelectorAll; replace-outbound-value TextDecoder.prototype.decode /^[{]"accountMeta":/ !; prevent-element-src-loading script /^https:[/][/][^/]+[/][^/.?#]+[.]js$/; replace-argument Element.prototype.setAttribute 1 '/^https:[/][/][^/]+[/][^/.?#]+[.]js$/' 'data:text/javascript;base64,KCk9Pnt9'
 bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read MutationObserver; abort-on-property-read document.currentScript false; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/init; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/status; replace-argument Symbol.for 0 '/^_(?:adblock_report|page_init|frame_init)_flag$/' __aub_globals; override-property-read DOMStringMap.prototype.unblock 9 false; replace-fetch-response '/"accountMeta":/' '!' '"rules":'; override-property-read Navigator.prototype.userAgent googlebot false; override-property-read navigator.userAgent googlebot false; abort-on-iframe-property-read navigator.userAgent; replace-outbound-value Element.prototype.getAttribute /^1$/ 9; replace-argument JSON.parse 0 '/"accountMeta":/' '!'; replace-outbound-value JSON.stringify '/^\\{.*"(?:i":"(?:init|status)"|t":"https?:\\/\\/).*\\}$/' '!'; abort-on-property-read googletag false; replace-argument fetch 0 '/^https:[/][/][^/?#]+[/][?](?=(?:[a-z0-9]{1,6}=[a-z0-9]*[-._][a-z0-9]*&){2,})/' 'https://0.0.0.0/?'
-bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-read MutationObserver; abort-on-property-read document.currentScript false; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/init; replace-fetch-response '/^{"accountMeta":/' '{"skip":true,"accountMeta":' url:/status; replace-argument Symbol.for 0 '/^_(?:adblock_report|page_init|frame_init)_flag$/' __aub_globals; override-property-read DOMStringMap.prototype.unblock 9 false; replace-fetch-response '/"accountMeta":/' '!' '"rules":'; override-property-read Navigator.prototype.userAgent googlebot false; override-property-read navigator.userAgent googlebot false; abort-on-iframe-property-read navigator.userAgent; replace-outbound-value Element.prototype.getAttribute /^1$/ 9; replace-argument JSON.parse 0 '/"accountMeta":/' '!'; replace-outbound-value JSON.stringify '/^\\{.*"(?:i":"(?:init|status)"|t":"https?:\\/\\/).*\\}$/' '!'; abort-on-property-read googletag; replace-argument fetch 0 '/^https:[/][/][^/?#]+[/][?](?=(?:[a-z0-9]{1,6}=[a-z0-9]*[-._][a-z0-9]*&){2,})/' 'https://0.0.0.0/?'
 bedienungsanleitu.ng,bruksanvisni.ng,bruksanvisningpdf.no,handleidi.ng,hasznalati-utasitasok.hu,huang-dan.vn,instrukcjaobslugipdf.pl,juhend.ee,kayttooh.je,kullanimkilavuzu.com.tr,manual.ar,manual.bo,manual.com.ve,manual.cr,manualdeinstructiuni.ro,manual.do,manual.ec,manualeduso.it,manualeitaliano.it,manuales.com.co,manuales.mx,manual.gt,manual.hn,manual.md,manual.nz,manual.pa,manualpdf.cl,manualpdf.co.il,manualpdf.com.br,manualpdf.es,manualpdf.in,manualpdf.pt,manualpdf.us,manual.pe,manua.ls,manuals.ca,manuals.co.uk,manualsearcher.com,manual.sv,manualypdf.cz,modesdemploi.fr,pdfmanualer.dk,petunjuk.co.id,prirocnikpdf.si,prirucky.sk,prirucnici.hr,rokasgramataspdf.lv,uputstvo.rs,usermanuals.au,vadovaspdf.lt,xn----2lbcmca4cdtsdb1c.gr,xn--80aaexjatkpdggghih8b1a2yhv.com.ua,xn--80adah2aybmok5f.bg,xn--80aweql3c59aea5q.xn--80ao21a,xn--cck4d8b3a5a.jp,xn--pgbibcr5haie7b.xn--ngbc5azd,xn--vg1b14l6tk.xn--3e0b707e#$#abort-on-property-write Object.prototype.ADBLOCK_REPORT false
 bedietcatering.pl,todosobrewindows.com,peppermotion.com,hrforecast.com,ct.nl,rachfeed.com,vernetzt-wachsen.de,planetanim.fr##.cli-modal-backdrop
 bedstyle.jp##.code-mc-container-panel:has(a[href$="/ranking.html"])
@@ -91427,6 +91425,7 @@ daiso-sangyo.co.jp##.metajob
 daisomall.co.kr##.header_top
 daiwa-cycle.co.jp##.cookie_policy_linkbox
 daiwa-info.hu###wrap
+daiwa.jp##.m-sns-area
 daizhuzai.com##.myad_wrap,.adsbygoogle
 dajar.pl##.css-jjd2se
 dajie.com##.envelop_layer
@@ -466504,6 +466503,7 @@ gentside.com,maxisciences.com##.invite-popin#newsletter-invite
 gentside.de###likeboxreceiver
 gentside.de###sharereceiver
 genussmagazin-frankfurt.de,journal-frankfurt.de###nutzungs_einverstaendnis
+genusswelt-hanstedt.de,wolfshotel.de##.ngcookiewarning
 genxy-net.com##.sns_share_btn
 geo-fs.com##.geofs-adbanner
 geo-fs.com##.geofs-cooked
@@ -473533,6 +473533,7 @@ hltv.org##.parimatch-firstcol-box
 hltv.org##.skinport
 hltv.org##.team-player-profile-below-trophies-placement
 hltv.org##.world-ranking-banner
+hltv.org##body[data-href]:style(background-image:none;)
 hltv.org##csmoney-skins-widget
 hltv.org##img[src^="https://www.hltv.org/img/"][src*="&s="]
 hltv.org##img[width="320"][height="560"]
@@ -524980,6 +524981,7 @@ primetimer.com###primis-ad-container
 primetimer.com##.optidigital-wrapper-div
 primetimer.com#$#body { overflow: auto !important; }
 primetimer.com#$#div[id^="adwall-"] { display: none !important; }
+primevid.click##+js(disable-newtab-links)
 primevid.click##a[href^="https://fairscrew.com/"]
 primevid.click##body > a#aaaa[target="_blank"]
 primevid.click#%#//scriptlet('disable-newtab-links')
@@ -788603,6 +788605,7 @@ zzzyk.com###Tinfo
 ||8test.ru^
 ||8testov.ru^
 ||8tevgb2z2t2pf9.cyou^
+||8tfuvqyg24tinqu1eu5tib9fcenoh.cfd^
 ||8tglybne443zhyuvc3.rest^
 ||8thstreetlatinas.com^
 ||8ti9p.bemobtrk.com^
@@ -887396,6 +887399,7 @@ zzzyk.com###Tinfo
 ||alyflores08.clickfunnels.com^
 ||alyhdiviponline.shop^
 ||alyhlhyhaetbk.com^
+||alyhmndxphhal.website^
 ||alyjofficial.com^
 ||alynawebx.go.ro^
 ||alynet.fr^
@@ -931531,6 +931535,7 @@ zzzyk.com###Tinfo
 ||asee.prodepl.top^
 ||aseegrib.com^
 ||aseelsfinanceae.com^
+||aseemeui.com^
 ||aseemthedream.com^
 ||aseethegivers.top^
 ||aseets-auto.rbl.ms^
@@ -957943,6 +957948,7 @@ zzzyk.com###Tinfo
 ||banditmovies.com^
 ||bandito-api.perso.nile.works^
 ||banditsblog.com^
+||banditsdiallel.rest^
 ||banditspasswords.com^
 ||banditsschmitz.cyou^
 ||banditunearly.cfd^
@@ -977812,6 +977818,7 @@ zzzyk.com###Tinfo
 ||bhwe3gqy662203qt.lib-oa-1.net.daraz.com^
 ||bhwe3gqy662203qt.net.daraz.com^
 ||bhwe3gqy662203qt.summer.net.daraz.com^
+||bhweadgnbihej.space^
 ||bhwfvfevnqg.com^
 ||bhwgdvpavsfzw.site^
 ||bhwjoa.cotopaxi.com^
@@ -1003272,6 +1003279,7 @@ zzzyk.com###Tinfo
 ||brevaxis-v240.com^
 ||brevetdescollege.fr^
 ||brevicellularis.regencylodge.com^
+||brevierdelicti.com^
 ||breville.pxf.io^
 ||breville.tt.omtrdc.net^
 ||brevillesale.com^
@@ -1012639,6 +1012647,7 @@ zzzyk.com###Tinfo
 ||bunlorad.web.app^$all
 ||bunlxlhmsoizsa.com^
 ||bunnefeld-anhaengerbau.de^
+||bunniacoshes.com^
 ||bunniaplebby.help^
 ||bunnicocasino.fr^
 ||bunnie.booru.org^
@@ -1080085,6 +1080094,7 @@ zzzyk.com###Tinfo
 ||comboatory53.com^
 ||combocomp.com^
 ||combodanet.uni.me^
+||combofabraea.com^
 ||combofile4u.click^
 ||combofix.org^
 ||combojoy.com^
@@ -1122032,6 +1122042,7 @@ zzzyk.com###Tinfo
 ||dahflix.com^
 ||dahgakbalo.com^
 ||dahhegnmbrdgv.site^
+||dahhxakbmffeq.site^
 ||dahilalcapitalinvest.com^
 ||dahkexes.com^
 ||dahkino.comli.com^
@@ -1201594,6 +1201605,7 @@ zzzyk.com###Tinfo
 ||eidersalias.com^
 ||eidersrettory.com^
 ||eiderswergelt.com^
+||eideticappealsoreodon.cfd^
 ||eidfeast.com^
 ||eidjuki.s3.us-west-004.backblazeb2.com^
 ||eidk.duckdns.org^
@@ -1242038,6 +1242050,7 @@ zzzyk.com###Tinfo
 ||en25.com^
 ||en3ez7v505kx8.x.pipedream.net^
 ||en407etr.com^
+||en46lr1p73iw6l9g6fr.rest^
 ||en4rpc9y5lhxfh.cfd^
 ||en590d2d6.net^
 ||en5wr67sag3.com^
@@ -1246869,6 +1246882,7 @@ zzzyk.com###Tinfo
 ||epochheelbiography.com^
 ||epochlookout.com^
 ||epochpaperbox.com^
+||epochsmoricewatts.cfd^
 ||epochtimes.de/assets/themes/eptde16/popup/fb-like-epochtimes.de.html
 ||epochtimes.de/epoch-mp/epoch_mp.min.js
 ||epochtimes.evergage.com^
@@ -1251296,6 +1251310,7 @@ zzzyk.com###Tinfo
 ||essincaz.com^
 ||essitco.net^
 ||essivesirshipcontext.cfd^
+||essivesurges.cfd^
 ||essizs.com^
 ||essjetuhfuo.com^
 ||essmc.us^
@@ -1276411,6 +1276426,7 @@ zzzyk.com###Tinfo
 ||fehc.caching.oysterfloats.com^
 ||feher-buch.de^
 ||fehhashyearto.website^
+||fehhwrauhfype.site^
 ||fehjys.ga^
 ||fehler-451.de^
 ||fehlgeschlagen-paketzustellung.com^
@@ -1310236,6 +1310252,7 @@ zzzyk.com###Tinfo
 ||fxab9iuprt.com^
 ||fxacyhost.com^
 ||fxadviceformeandyou.com^
+||fxalcixuxzpbi.site^
 ||fxalzjmonwkiy.website^
 ||fxandco.com^
 ||fxatmen.com^
@@ -1394282,6 +1394299,7 @@ zzzyk.com###Tinfo
 ||gloveroadmap.com^
 ||gloverstech.com^
 ||gloverzz.net^
+||glovesfuran.com^
 ||glovesinvest.com^
 ||glovesusage.com^
 ||glovesusage.com^$popup
@@ -1442277,6 +1442295,7 @@ zzzyk.com###Tinfo
 ||gymnasiumfilmgale.com^
 ||gymnasiumvestigeking.com^
 ||gymnicsomler.cyou^
+||gymnurenoilage.com^
 ||gymony.club^
 ||gymoutlet-pl.shop^
 ||gympass.vercel.app^
@@ -1458153,6 +1458172,7 @@ zzzyk.com###Tinfo
 ||hfk128dfs-dsfbheuoys.xyz^
 ||hfk7j.top^
 ||hfkjdshjdhfsfdlkj.com^
+||hfkjmmzposboa.online^
 ||hfkncj-qalcg.top^
 ||hfknoftkkkmbi.space^
 ||hfkprs.jrcoop.co.kr^
@@ -1477627,6 +1477647,7 @@ zzzyk.com###Tinfo
 ||huqiinxy.click^
 ||huqindustries.co.uk^
 ||huqkbq.misterrunning.com^
+||huqkkclyxemhp.website^
 ||huqraedu.com^
 ||huqwei.com^
 ||hur.cn/AhurD/*.gif
@@ -1523361,6 +1523382,7 @@ zzzyk.com###Tinfo
 ||isuterpilih.goasrv.com^
 ||isuwifauzap.com^
 ||isuzi.com^
+||isvatuhojykze.space^
 ||isvbr.net^
 ||isvegan.com^
 ||isveiz.watch^
@@ -1542201,6 +1542223,7 @@ zzzyk.com###Tinfo
 ||jquerytools.goaserv.com^
 ||jqueryui.com^
 ||jqueryui.generalmotorscorpora.tt.omtrdc.net^
+||jqufjojdbxshx.online^
 ||jqufwtgnsqlwj.site^
 ||jquliu.tiamokorea.com^
 ||jqurey.vip^
@@ -1553425,6 +1553448,7 @@ zzzyk.com###Tinfo
 ||kappalinks.com^
 ||kappalinks.com^$popup
 ||kappapsi.org^
+||kappascurrane.rest^
 ||kappasfrance.fr^
 ||kappasrechaw.cyou^
 ||kappasuomi.com^
@@ -1555449,6 +1555473,7 @@ zzzyk.com###Tinfo
 ||kbyjxhnweoi.com^
 ||kbylvuaxsrtoi.site^
 ||kbymnqiomnegs.com^
+||kbymqkiodvwle.website^
 ||kbyqzt.xxxlutz.cz^
 ||kbywyjnqrjaaa.top^
 ||kbz0pwvxmv.com^
@@ -1562715,6 +1562740,7 @@ zzzyk.com###Tinfo
 ||kjhkt.parikart.com^
 ||kjhkzn.clarins.co.kr^
 ||kjhlxuvkdqteb.website^
+||kjhmvevmacbch.online^
 ||kjhotdgiukj6.weeblysite.com^
 ||kjhw71gz849bka9.pr0xqyrgl.com^
 ||kjhxw.xyz^
@@ -1623148,6 +1623174,7 @@ zzzyk.com###Tinfo
 ||lokuhyao.beget.tech^
 ||lokum1985.republika.pl^
 ||lokvishwas.org^
+||lokvqdtivujpe.site^
 ||lokzonapp.anex-i.com^
 ||lol.bash.org.ru^
 ||lol.businesstour.net^
@@ -1695782,6 +1695809,7 @@ zzzyk.com###Tinfo
 ||mloyyv.getrenttoown.com^
 ||mlp-service.adtelligence.de^
 ||mlp-tracking.adtelligence.de^
+||mlpbbontwcvbj.online^
 ||mlpcollection.com^
 ||mlpenterprises.com.ng^
 ||mlpeqwkruffs.com^
@@ -1748251,6 +1748279,7 @@ zzzyk.com###Tinfo
 ||noria.advertserve.com^
 ||noribus.no-ip.biz^
 ||noribus.no-ip.info^
+||noriceplage.rest^
 ||norikkon.com^
 ||norilaeeddered.info^
 ||norilsk-news.ru^
@@ -1789506,6 +1789535,7 @@ zzzyk.com###Tinfo
 ||outtalkwafts.top^
 ||outtasked.cfd^
 ||outtaskhautein.guru^
+||outtaskhypoxis.cyou^
 ||outtasknapaea.click^
 ||outtds.com^
 ||outtechnicalspiteful.com^
@@ -1790366,6 +1790396,7 @@ zzzyk.com###Tinfo
 ||ovv2-h6.web.app^
 ||ovv2-h6.web.app^$all
 ||ovvddcpjqndfv.com^
+||ovvfhlxwujuls.online^
 ||ovvghgmsdefhf.online^
 ||ovvideo.xyz^
 ||ovvmptgnrskmmkr.com^
@@ -1822412,6 +1822443,7 @@ zzzyk.com###Tinfo
 ||piranha.mediumsuite.co.uk^
 ||piranha.minnmyatsoe.com^
 ||piranhacheats.com^
+||piranhaclavolapewing.cfd^
 ||piranhaprofits.net^
 ||piranho.com^
 ||piranho.de^
@@ -1825844,6 +1825876,7 @@ zzzyk.com###Tinfo
 ||pjqchcfwtw.com^
 ||pjqckrpgoufde.website^
 ||pjqrr.agapexoxo.com^
+||pjqyqyeznfwof.online^
 ||pjrkspcllfpji.online^
 ||pjrlztgwix.com^
 ||pjrtamlmqaaoe.space^
@@ -1858674,6 +1858707,7 @@ zzzyk.com###Tinfo
 ||ptwo.dehhg.xyz^
 ||ptx.adj.st^
 ||ptx18.com^
+||ptxavpuavrqfi.online^
 ||ptxcfn.icu^
 ||ptxd.com^
 ||ptxhfxkvetqjn.online^
@@ -1876223,6 +1876257,7 @@ zzzyk.com###Tinfo
 ||qjdgrcupkaqvqe.bid^
 ||qjdlivr.com^
 ||qjdmfv.natchezss.com^
+||qjdvzctoxrlbd.website^
 ||qjeasq.unicarioca.edu.br^
 ||qjekt0c.xyz^
 ||qjern-8q4-1zst-binbz-09122026-aa.pages.dev^
@@ -1878745,6 +1878780,7 @@ zzzyk.com###Tinfo
 ||qrbbbsnqrdyei.site^
 ||qrbizr.cn^
 ||qrbptbpztjrwq.site^
+||qrbsawtrxfnaj.site^
 ||qrbtg.com^
 ||qrc-handel.com^
 ||qrcc.me^
@@ -2133799,6 +2133835,7 @@ zzzyk.com###Tinfo
 ||rhxkij.vstyle.vn^
 ||rhxkzd.jane.com^
 ||rhxshop.com^
+||rhxwdlaeydtfu.space^
 ||rhxwnd.xyz^
 ||rhxyvgghfg-qujooeo-36df9q5-texh0p5p4h.pages.dev^
 ||rhybey.gap.co.jp^
@@ -2136115,6 +2136152,7 @@ zzzyk.com###Tinfo
 ||rivelixioai.live^
 ||rivelixiotrade.com^
 ||rivelizio.com^
+||rivellunpower.cyou^
 ||riven-trust.company^
 ||riven-trust.live^
 ||riven3.online^
@@ -2150891,6 +2150929,7 @@ zzzyk.com###Tinfo
 ||rvrfoskjq.bid^
 ||rvrfqubqnaxmf.online^
 ||rvrl1srlq.com^
+||rvrnfeialnzxz.online^
 ||rvrpushserv.com^
 ||rvrpushserv.com^$popup
 ||rvrpushsrv.com^
@@ -2211752,6 +2211791,7 @@ zzzyk.com###Tinfo
 ||shtaketniki.ru^
 ||shtatuo.cn^
 ||shtau.voluumtrk.com^
+||shtebhxutexmn.space^
 ||shteoddyxckqn.online^
 ||shtest.epay.163.com^
 ||shtetelaloysia.qpon^
@@ -2288762,6 +2288802,7 @@ zzzyk.com###Tinfo
 ||stereos2.crutchfield.com^
 ||stereos2s.crutchfield.ca^
 ||stereos2s.crutchfield.com^
+||stereosnowts.cfd^
 ||stereospoutfireextinguisher.com^
 ||stereosuspension.com^
 ||stereoswitch.de^
@@ -2320832,6 +2320873,7 @@ zzzyk.com###Tinfo
 ||taskcomment-peak.com^
 ||taskconcealbreathe.com^
 ||taskdelight.com^
+||taskedbewigs.cyou^
 ||tasker.shop^
 ||taskerempresascol.co^
 ||taskew.com^
@@ -2417073,6 +2417115,7 @@ zzzyk.com###Tinfo
 ||uwrpquqrmi.bid^
 ||uwrr.cn^
 ||uwrtb.onedigitalad.com^
+||uwrvsjuziqpji.website^
 ||uwrzjgtnur.com^
 ||uws-usps.shop^
 ||uwsaqoi.icu^
@@ -2417819,6 +2417862,7 @@ zzzyk.com###Tinfo
 ||uzsywcdthqplzv.bid^
 ||uzt7ud70j1.com^
 ||uztdgsptmbdjf.website^
+||uztdjrbvwc.com^
 ||uztnsoobcrzoy.site^
 ||uztps.com^
 ||uztyvfk.cn^$third-party,image
@@ -2477206,6 +2477250,7 @@ zzzyk.com###Tinfo
 ||wjetuwnj.go-static.info^
 ||wjevvjxwg.com^
 ||wjeyvgrohtkhl.site^
+||wjfftszcsifvz.online^
 ||wjfkoqueatxdmqw.biz^
 ||wjfodgmj.in^
 ||wjfxvznrd.com^
@@ -2478899,6 +2478944,7 @@ zzzyk.com###Tinfo
 ||wnvszry.bond^
 ||wnvu.cn^
 ||wnvxsbctvedod.online^
+||wnvzrzzmodfhd.site^
 ||wnwfa.blogspot.fi^
 ||wnwjibytov.top^
 ||wnwkt6206g.com^
@@ -2568265,6 +2568311,7 @@ zzzyk.com###Tinfo
 ||yyt.irs01.com^
 ||yytcdn.com/uploads/player_image/
 ||yytcdn.com/user/bugles/
+||yytebuhqzmkag.space^
 ||yytfworld.com^
 ||yytlw.com^
 ||yytng.blogspot.am^
@@ -2571913,6 +2571960,7 @@ zzzyk.com###Tinfo
 ||zdaaac.w8510.com^
 ||zdaam10aqq.data.adobedc.net^
 ||zdaasdafq.w8510.com^
+||zdabbhuxqiwxr.website^
 ||zdabnt.buzz^
 ||zdabnt.live^
 ||zdabnv.w8510.com^
