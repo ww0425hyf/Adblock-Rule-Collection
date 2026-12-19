@@ -4,8 +4,8 @@
 !Homepage: https://github.com/REIJI007/Adblock-Rule-Collection
 !LICENSE1：https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-GPL3.0
 !LICENSE2：https://github.com/REIJI007/Adblock-Rule-Collection/blob/main/LICENSE-CC%20BY-NC-SA%204.0
-!生成时间: 2026-12-19 23:36:47 UTC+08:00
-!有效规则数目: 2593662
+!生成时间: 2026-12-20 03:18:29 UTC+08:00
+!有效规则数目: 2593726
 
 $$a[href="/js/app.htm?url="]
 $$a[href="changhong886.com"]
@@ -873156,6 +873156,7 @@ zzzyk.com###Tinfo
 ||aitsehoulroapo.net^
 ||aitsngnuu.angelcities.com^
 ||aitsouty.top^
+||aittnhnvcxyos.website^
 ||aitugmtvcanxdh.com^
 ||aitum-tv.net^
 ||aitum-tv.net^$all
@@ -878033,6 +878034,7 @@ zzzyk.com###Tinfo
 ||alhizaperfumes.com^
 ||alhkanbodrbve.online^
 ||alhloghomes.pushengage.com^
+||alhlqkqmgqqgh.online^
 ||alhmams.no-ip.info^
 ||alhnoakqwahiw.online^
 ||alhopital.apps-1and1.net^
@@ -969059,6 +969061,7 @@ zzzyk.com###Tinfo
 ||beloboka.link^
 ||belocean.com.mm^
 ||beloferma.ru^
+||belogeuafwfxt.website^
 ||belogss.herokuapp.com^
 ||belohnung24.com^
 ||beloidgalah.cyou^
@@ -970783,6 +970786,7 @@ zzzyk.com###Tinfo
 ||besoo.no-ip.biz^
 ||besortkotower.website^
 ||besotclausdews.cyou^
+||besourorbits.com^
 ||besoveg.com^
 ||besowin.com^
 ||bespakerubbles.com^
@@ -987285,6 +987289,7 @@ zzzyk.com###Tinfo
 ||bleawwsm.com^
 ||bleb.com^
 ||blebesidents.info^
+||blebspout.com^
 ||blechboerscxe.shop^
 ||blechihuahuahome.com^
 ||blechtreff.de.intellitxt.com^
@@ -1096117,6 +1096122,7 @@ zzzyk.com###Tinfo
 ||cowisdom.com^
 ||cowishbrawlis.qpon^
 ||cowkinecloven.cfd^
+||cowkineismal.com^
 ||cowkiss.com^
 ||cowkmallow.cyou^
 ||cowlandagroindustries.com^
@@ -1097945,6 +1097951,7 @@ zzzyk.com###Tinfo
 ||cqaipi.cristaiscadoro.com^
 ||cqaiylftp.com^
 ||cqamerica.net^
+||cqamfaezocuvt.space^
 ||cqaqwekgzvkek.tech^
 ||cqb2ynk6speoebez.10-marketing.net.daraz.com^
 ||cqbabfsyfqse.com^
@@ -1123228,6 +1123235,7 @@ zzzyk.com###Tinfo
 ||darkmarketsurllist.link^
 ||darkmedia.devarts.pro^
 ||darkmeep.duckdns.org^
+||darkmeteor.com^
 ||darkmfbipedjt.space^
 ||darkminder.co^
 ||darkmode.study^
@@ -1133637,6 +1133645,7 @@ zzzyk.com###Tinfo
 ||dattlife.com^
 ||datto.evergage.com^
 ||datto.greenhouse.io^
+||dattosbuncal.com^
 ||dattoscog.rest^
 ||dattoswitches.com^
 ||dattr.com^
@@ -1142293,6 +1142302,7 @@ zzzyk.com###Tinfo
 ||demobazv.com^
 ||demobl.cityads.com^
 ||demobox.teads.tv^
+||demobsrammier.com^
 ||democasino.fr^
 ||democdm.slgnt.eu^
 ||democide.news^
@@ -1158500,6 +1158510,7 @@ zzzyk.com###Tinfo
 ||dkhugroxzjylp.website^
 ||dkhvvvstvgett.cloudfront.net^
 ||dkhywqapojyk7.cloudfront.net^
+||dkiadqshy.de^
 ||dkihlqwmd.com^
 ||dkiig.misen.com^
 ||dkijbymomybjs.site^
@@ -1183966,6 +1183977,7 @@ zzzyk.com###Tinfo
 ||dxkqbun227vd2.cloudfront.net/bundle/gogo-complete.js$all
 ||dxkulture.com^
 ||dxkuwz.domyown.com^
+||dxkzsvztlvgmw.website^
 ||dxl.btttag.com^
 ||dxlg-app.quantummetric.com^
 ||dxlg-sync.quantummetric.com^
@@ -1250293,6 +1250305,7 @@ zzzyk.com###Tinfo
 ||esttrk.com^
 ||esttut.tsum.ru^
 ||estuantaccurse.cyou^
+||estuantstanze.rest^
 ||estuary-data.com/ga4-identify
 ||estuary98.top^
 ||estuarybethel.cfd^
@@ -1256719,6 +1256732,7 @@ zzzyk.com###Tinfo
 ||eviclick.pro^
 ||evictblousenosy.com^
 ||evictoutlook.com^
+||evictstechnic.cfd^
 ||evideeffections.info^
 ||evidence-assume.com^
 ||evidence-believe.com^
@@ -1273358,6 +1273372,7 @@ zzzyk.com###Tinfo
 ||fcxxffvjrztgz.space^
 ||fcxxsl.com^
 ||fcy8c.app.link^
+||fcyjacktar.cyou^
 ||fcyrsbe.com^
 ||fcytr.duckdns.org^
 ||fczaifik.com^
@@ -1304736,6 +1304751,7 @@ zzzyk.com###Tinfo
 ||ftcguardian.com/privacy-update$script
 ||ftchinese.com/a.html
 ||ftchinese.com/m/marketing/
+||ftchowmnoomfy.website^
 ||ftcih.trytroop.com^
 ||ftcjcmcovx.com^
 ||ftckvcencoooi.online^
@@ -1304771,6 +1304787,7 @@ zzzyk.com###Tinfo
 ||ftecq.juicycouture.com^
 ||ftee.fr^
 ||fteenfa.cc^
+||ftejkqxjtkgct.online^
 ||ftejmlwjghjdp.space^
 ||ftelh.no-ip.biz^
 ||fteol-ukit.ac.id^
@@ -1307144,6 +1307161,7 @@ zzzyk.com###Tinfo
 ||furaffinity.net/themes/beta/js/prebid-
 ||furaffinity.net/themes/beta/media/ad-pre-roll.mp4
 ||furahcnf.in^
+||furalburn.cfd^
 ||furanasthmas.help^
 ||furandipongidsspiker.cfd^
 ||furanelowness.com^
@@ -1439727,6 +1439745,7 @@ zzzyk.com###Tinfo
 ||gvkicsjxhxmk.la^
 ||gvkkgyozxagzk.website^
 ||gvkmifcvr.com^
+||gvkpltyjnufqe.site^
 ||gvkqpogjqvni.com^
 ||gvkuvskyddnud.website^
 ||gvkzvgm.com^
@@ -1448135,6 +1448154,7 @@ zzzyk.com###Tinfo
 ||havingsreward.com^
 ||havingunderwear.com^
 ||haviorshydnoid.com^
+||haviourexordia.com^
 ||haviourfostell.com^
 ||haviouseulom.club^
 ||haviouslyshoutesce.info^
@@ -1473205,6 +1473225,7 @@ zzzyk.com###Tinfo
 ||htegogwj.com^
 ||htemyemfkfz68gb8yx9m1io7png2y.cfd^
 ||hteniplvbxeqt.space^
+||htepmzjmurvsy.online^
 ||hterapiaiq.com^
 ||htetrnuftbbsistvcxmnnf8rric5k1509205422.nuid.imrworldwide.com^
 ||htevoo.xyz^
@@ -1489138,6 +1489159,7 @@ zzzyk.com###Tinfo
 ||ilk10.az^$third-party
 ||ilkalcoopbank.com^
 ||ilkalcoopbank.com^$all
+||ilkamaint.cyou^
 ||ilkambalaj.com^
 ||ilkay12.no-ip.biz^
 ||ilkbcknvgrhnr.xyz^
@@ -1593376,6 +1593398,7 @@ zzzyk.com###Tinfo
 ||lieferung.neu.planen.40-66-46-187.cprapid.com^
 ||lieferzentrum.com^
 ||liefesttzetse.com^
+||liefjnpszuloq.site^
 ||lieflyinsurer.cyou^
 ||lieflywantsfiorin.cfd^
 ||lieforepawsado.com^
@@ -1595432,6 +1595455,7 @@ zzzyk.com###Tinfo
 ||limitted.org^
 ||limitupdate.club^
 ||limitupgreaded.net^
+||limitybalagannod.cfd^
 ||limk.com^
 ||limkokwing-edu.cn^
 ||limkon.com^
@@ -1617188,6 +1617212,7 @@ zzzyk.com###Tinfo
 ||loeqrqbaezbr.top^
 ||loeqrqqeeemj.top^
 ||loeqrqqeewav.top^
+||loessalledgierveskit.cfd^
 ||loessfraised.com^
 ||loestrin.1.p2l.info^
 ||loetbbmhwkjcf.space^
@@ -1697634,6 +1697659,7 @@ zzzyk.com###Tinfo
 ||moca.info^
 ||mocafirst.at^
 ||mocafrodyty.pl^
+||mocajjondkpyg.website^
 ||mocarfeu.firebaseapp.com^
 ||mocarfeu.firebaseapp.com^$all
 ||mocarfeu.web.app^
@@ -1750193,6 +1750219,7 @@ zzzyk.com###Tinfo
 ||nquwtotbedsbw.website^
 ||nquy.xyz^
 ||nqvi-lnlu.icu^
+||nqvitcrts.com^
 ||nqvjicowwihub.space^
 ||nqvlkmmti.com^
 ||nqvlw.com^
@@ -1767495,6 +1767522,7 @@ zzzyk.com###Tinfo
 ||okdyvjqdrbguk.online^
 ||okdzb3vhrpzlsrc8.azure.net.daraz.com^
 ||okdzb3vhrpzlsrc8.northamerica.net.daraz.com^
+||okdzdqooiknmb.space^
 ||oke-lagerkvoten-helpdesk.sitey.me^
 ||oke.mutuel-credible.com^
 ||oke365slot.art^
@@ -1784755,6 +1784783,7 @@ zzzyk.com###Tinfo
 ||osnov6aqj.eu.cc^
 ||osnowsports.com^
 ||osntuqxjcqmcy.website^
+||osnuejqmmxnyp.space^
 ||osny2p7a0k.com^
 ||oso.com.eg^
 ||oso.ipomea.com^
@@ -1788728,6 +1788757,7 @@ zzzyk.com###Tinfo
 ||ovisavonas.online^
 ||ovisesv9.beget.tech^
 ||ovishel.org^
+||ovisvinyls.com^
 ||ovitkizatelefon.com^
 ||ovits.top^
 ||oviwtvswp.com^
@@ -1790471,6 +1790501,7 @@ zzzyk.com###Tinfo
 ||oyvyfqhejqhy.xyz^
 ||oyvyxj.cn^
 ||oywdlsbwkklw.com^
+||oywhfvheimmdj.space^
 ||oywhowascryingfo.com^
 ||oywmcoplfbsao.site^
 ||oywsjk1o1vptrb5o.net.daraz.com^
@@ -1824615,6 +1824646,7 @@ zzzyk.com###Tinfo
 ||pkjl00l.cn^
 ||pkjmmn.icu^
 ||pkjouzfyf.com^
+||pkjslkkgkxkaf.online^
 ||pkk.fitizenjeans.com^
 ||pkk1.zuimeiniwo.com^
 ||pkkc.peblla.app^
@@ -1832955,6 +1832987,7 @@ zzzyk.com###Tinfo
 ||pob-mob2.websearchbrowser.com^
 ||pobaftern.info^
 ||pobawe.typology.com^
+||pobbydisco.com^
 ||pobckyehj-mpoejk.com^
 ||pobd.bosd.online^
 ||pobedastaff.ru^
@@ -1836381,6 +1836414,7 @@ zzzyk.com###Tinfo
 ||pooprintsheartland.com^
 ||poopsgiblet.cyou^
 ||poopsmussy.space^
+||poopswreathsmalpais.cyou^
 ||poopthree.com^
 ||pooptoom.net^
 ||poor.com^
@@ -1876308,6 +1876342,7 @@ zzzyk.com###Tinfo
 ||qpkdnupzke.com^
 ||qpkhlhymhzztw.space^
 ||qpkiqe.catawiki.nl^
+||qpkmecitnvlir.website^
 ||qpknmanfrzxqw.space^
 ||qpkykbcrykyjl.website^
 ||qpkyqrafgsacm.com^
@@ -1905848,6 +1905883,7 @@ zzzyk.com###Tinfo
 ||r1l56ebuix9svify.partner-bamboo.net.daraz.com^
 ||r1l56ebuix9svify.partner.net.daraz.com^
 ||r1mbzu.iudasitebuildng.org^
+||r1mypwltvb6bk8n.cfd^
 ||r1oman.com^
 ||r1ow3t.person.a1travelpershore.co.uk^
 ||r1owcxiy50.com^
@@ -2144798,6 +2144834,7 @@ zzzyk.com###Tinfo
 ||rizkigkmoa.in^
 ||rizkitech.com^
 ||rizkyamaliamebel.co.id^
+||rizlcumc.de^
 ||rizlhvb.cn^
 ||rizmuko.shop^
 ||riznacnik-hr.com^
@@ -2159189,6 +2159226,7 @@ zzzyk.com###Tinfo
 ||rvkhazel.com^
 ||rvkhlhgowg.data.adobedc.net^
 ||rvkosjzgryhrt.online^
+||rvkqlhcsmsuqo.online^
 ||rvktu.com^
 ||rvkwfhxfewzco.online^
 ||rvlcabsakhoog.space^
@@ -2203312,6 +2203350,7 @@ zzzyk.com###Tinfo
 ||sgrbjfqxkkeud.website^
 ||sgreen.erne.co^
 ||sgreporting.getadmiral.com^
+||sgrmenjksqpcz.space^
 ||sgrnhwyqxdk.pw^
 ||sgrreqyxvigwuh.com^
 ||sgrtb.onedigitalad.com^
@@ -2247333,6 +2247372,7 @@ zzzyk.com###Tinfo
 ||solverde.pt^
 ||solveround.com^
 ||solversmeath.cyou^
+||solversrivel.com^
 ||solveseek.com^
 ||solveta.lovable.app^
 ||solvethem.com^
@@ -2249133,6 +2249173,7 @@ zzzyk.com###Tinfo
 ||soqh.datawirefra.me^
 ||soqikbe.cn^
 ||soqitntsrxvio.website^
+||soqjfcogqwfuf.online^
 ||soqlfrrzjhnjr.online^
 ||soqltkribrojx.space^
 ||soqnxhihylrnu.space^
@@ -2252565,6 +2252606,7 @@ zzzyk.com###Tinfo
 ||specialdiscountsforyou.site^
 ||specialdiscountthisweek.com^
 ||specialevent.informaengage.com^
+||specialflame.mobi^
 ||specialforstrangers.blogspot.com^
 ||specialforyou1.site^
 ||specialfox.cool^
@@ -2306704,6 +2306746,7 @@ zzzyk.com###Tinfo
 ||sunnyandshareofficial.com^
 ||sunnyandshareofficial.net^
 ||sunnyata.tora.ru^
+||sunnybasil.info^
 ||sunnybet-casino.fr^
 ||sunnybet.fr^
 ||sunnybetcasino.fr^
@@ -2331237,6 +2331280,7 @@ zzzyk.com###Tinfo
 ||tcptest.no-ip.info^
 ||tcpts.nutrafol.com^
 ||tcpudpnet.ddns.net^
+||tcq8w7nlwrjwrnji88b8lie7i686m2m.rest^
 ||tcqjuuliejn.me^
 ||tcqpesps.shop^
 ||tcquiescet.lol^
@@ -2333885,6 +2333929,7 @@ zzzyk.com###Tinfo
 ||tedsaliesdirekt.info^
 ||tedsatm.clickfunnels.com^
 ||tedseekpeak.live^
+||tedserosae.click^
 ||tedsplans.hop.clickbank.net^
 ||tedtaxi.com^
 ||tedtr.xyz^
@@ -2338518,6 +2338563,7 @@ zzzyk.com###Tinfo
 ||tennoito.jp^$doc
 ||tennshinomitibiki01.com^
 ||tennubifaces.com^
+||tennucuisine.com^
 ||tennysondonehue.com^
 ||tennysonianism.info^
 ||teno-bet.fr^
@@ -2339231,6 +2339277,7 @@ zzzyk.com###Tinfo
 ||terfezhogback.uno^
 ||terfumescom.com^
 ||tergacandent.cfd^
+||tergalogreishburiti.cfd^
 ||tergantbegnaw.com^
 ||tergun.com^
 ||terhimpa.pro^
@@ -2355845,6 +2355892,7 @@ zzzyk.com###Tinfo
 ||tjeanrwikjcum.site^
 ||tjeeze.nl^
 ||tjekscores.dk^
+||tjeljujyylkfz.website^
 ||tjeltrixai.net^
 ||tjem.com^
 ||tjemb.southlandorganics.com^
@@ -2390645,6 +2390693,7 @@ zzzyk.com###Tinfo
 ||tsyschoicebusiness.com^
 ||tsystems01.webtrekk.net^
 ||tsyvxbgnidhjl.website^
+||tsyzqyazazxgz.online^
 ||tsz.strunz.com^
 ||tszcmwlhyenva.space^
 ||tszedu.com^
@@ -2390913,6 +2390962,7 @@ zzzyk.com###Tinfo
 ||ttdetect.staticimgfarm.com^
 ||ttdgbh.top^
 ||ttdgboavrvssg.website^
+||ttdl-ads.b-cdn.net^
 ||ttdm2.me^
 ||ttdmrvck.com^
 ||ttdns2.com/obj/ttastatic-sg/account_center_i18n_web_v2/sg/statics_v2/js/2524.06661d799c021decdfdd.bundle.js$all
@@ -2394312,6 +2394362,7 @@ zzzyk.com###Tinfo
 ||tvnacqljeskcc.website^
 ||tvnaesiqhbkod.online^
 ||tvnamu2.com^
+||tvnaomrbpjdyl.space^
 ||tvnapi.quarticon.com^
 ||tvnetfcgpjq.bid^
 ||tvnews.or.kr^
@@ -2395739,6 +2395790,7 @@ zzzyk.com###Tinfo
 ||twmenqpw26tlqk-pages-dev.translate.goog^
 ||twmenqpw26tlqk-pages-dev.translate.goog^$all
 ||twmgghomevcxv.website^
+||twmjhcrcvqlzk.website^
 ||twmusic.proxydns.com^
 ||twmvjfatla.com^
 ||twmykwjrpr.com^
@@ -2397541,6 +2397593,7 @@ zzzyk.com###Tinfo
 ||tzitziklishop3.ddns.net^
 ||tzitziklishop4.ddns.net^
 ||tzivigaxsxh.in^
+||tzixoexbdcdyo.site^
 ||tzj.bq9tqqerhiz5vyt.cyou^
 ||tzj1kcm1z8vg3bn.cyou^
 ||tzjngascinro.com^
@@ -2406152,6 +2406205,7 @@ zzzyk.com###Tinfo
 ||umbelcannons.com^
 ||umbemonop.info^
 ||umbercompisy.pro^
+||umberedbleaunt.click^
 ||umberhat.world^
 ||umberquill.com^
 ||umbersurf.top^
@@ -2425513,6 +2425567,7 @@ zzzyk.com###Tinfo
 ||uwmlhomlctldk.space^
 ||uwmlmhcjmjvuqy.xyz^
 ||uwmsywuekjbcr.site^
+||uwmyfhgfkrofz.online^
 ||uwndb1kfumxgpkbq.10-marketing.net.daraz.com^
 ||uwndb1kfumxgpkbq.ae29-sjc12-dr01.net.daraz.com^
 ||uwndb1kfumxgpkbq.assets.net.daraz.com^
@@ -2439227,6 +2439282,7 @@ zzzyk.com###Tinfo
 ||vicwin.vip^
 ||vicwind.org.au^
 ||vicwulaw.com^
+||viczophqgrwzr.online^
 ||vid*/stats/event
 ||vid-adblocker.com^
 ||vid-adblocker.com^$all
@@ -2461244,6 +2461300,7 @@ zzzyk.com###Tinfo
 ||vyfrtu.neithermonth.shop^
 ||vyfrxuytzn.com^
 ||vyfxdg.luciotunesimd.net^
+||vyfxtgtvvfrcf.website^
 ||vyg.mobi^
 ||vyg.mobi^$third-party
 ||vygbmqrwgouhe8e-p.adkoffer.fr^
@@ -2474754,6 +2474811,7 @@ zzzyk.com###Tinfo
 ||wedreams.shop^
 ||wedreny.com^
 ||wedrifastct.com^
+||wedrillock.cyou^
 ||wedroid.net^
 ||wedrugtest.com^
 ||wedrythecountry28.ddns.net^
@@ -2493168,6 +2493226,7 @@ zzzyk.com###Tinfo
 ||wshow.c.appier.net^
 ||wshsoft.company^
 ||wshsoftware.site^
+||wshsqfvdoplsl.website^
 ||wshtsapp.co^
 ||wshtsapp.co^$all
 ||wshufa.com^
@@ -2495927,6 +2495986,7 @@ zzzyk.com###Tinfo
 ||wwkiosk.com^
 ||wwkkss.com^
 ||wwkt.adj.st^
+||wwkvhmseadbdo.site^
 ||wwlaoryovljbv.top^
 ||wwlaoryovljjr.top^
 ||wwlaoryovlqvr.top^
@@ -2561663,6 +2561723,7 @@ zzzyk.com###Tinfo
 ||xuwxbdafults.com^
 ||xuxa.no-ip.org^
 ||xuxarainhaencantada.goaserv.com^
+||xuxctmnqyhemqt.com^
 ||xuxiangkj.com^
 ||xuxiaoran.xyz^
 ||xuxjaqp.cn^
@@ -2566653,6 +2566714,7 @@ zzzyk.com###Tinfo
 ||ydjrew.fairplay142.com^
 ||ydjrmrsvrhkrb.site^
 ||ydjs.zol.com.cn^
+||ydjyolfomcgnn.online^
 ||ydkfiwfeunayp.website^
 ||ydkhkjmefxy.com^
 ||ydkj666.com^
@@ -2570304,6 +2570366,7 @@ zzzyk.com###Tinfo
 ||yngtuiuuegqk.in^
 ||yngtvbtzxzmoc.com^
 ||yngxtgj.com^
+||yngzrdkahgorz.space^
 ||ynhafvxotzgyw.online^
 ||ynhetcoypgnl.com^
 ||ynhhgr2zen.com^
@@ -2585390,6 +2585453,7 @@ zzzyk.com###Tinfo
 ||zjdpabwmeb.com^
 ||zjdruhn.xyz^
 ||zjdyhjhgsohaw.site^
+||zjdzkzkt.com^
 ||zje6.net^
 ||zjeanifhgszfb.site^
 ||zjedmeoqtthd.com^
